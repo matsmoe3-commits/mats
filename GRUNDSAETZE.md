@@ -9,7 +9,7 @@ Diese Regeln gelten für alles im Mats Hub, für jedes Tool und jeden Agenten. B
 - Repos mit Code oder Daten sind **privat**.
 - Zugänge (Tokens, Passwörter, Schlüssel) liegen nie im Code oder im Repo.
 - Externe Dienste nur mit Einstellungen, bei denen meine Daten nicht weitergegeben oder zum Training genutzt werden, soweit der Dienst das anbietet.
-- Agenten lesen und melden, sie handeln nicht ungefragt nach außen. Sie verschicken z. B. keine Nachrichten in meinem Namen.
+- Agenten lesen und melden, sie handeln nicht ungefragt nach außen. Nachrichten in meinem Namen verschicken sie nur, wenn ich im Einzelfall darum bitte.
 
 ## 2. Auf Laptop und Handy nutzbar
 
